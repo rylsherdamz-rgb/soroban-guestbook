@@ -45,6 +45,8 @@ account. Signing needs a connected, funded wallet.
 
 ## Run locally
 
+For the full Stellar CLI workflow (build, deploy, invoke, and deploying the frontend to Vercel), see [DEPLOY.md](DEPLOY.md).
+
 ```bash
 cargo test                       # contract tests
 cd frontend && cp .env.example .env   # paste your C… contract ID
